@@ -83,6 +83,7 @@ For multi-step tasks, state a brief plan — one line per step: `1. [Step] → v
 |---|---|
 | Claude Code 내부 동작·기능·설정·권한 메커니즘 확인, 하니스 파일(CLAUDE.md·AGENTS.md·rules·skill·agent) 작성·수정 | 추측하지 말고 claude-code-guide 에이전트(Codex 쪽 파일은 codex 플러그인으로 `$openai-docs`를 읽기 전용 실행). 하니스 수정은 작업당 한 번, 바뀌는 규칙과 관련된 문서만 확인 |
 | 여러 출처를 교차 검증하는 조사 | /demiurge:deep-research (WebSearch/WebFetch를 직접 반복 호출하지 말 것) |
+| 라이브러리·프레임워크·개발 도구 선정, 대체재 찾기, 하나의 상태 점검 | /demiurge:tool-pick (무엇을 쓸지 고르는 일이 아닌 조사는 deep-research) |
 | 기술 개념·아키텍처 논의·학습 | 학습 데이터로 초벌 + /demiurge:deep-research로 근거 보강 |
 | 새 스킬·에이전트 생성 | /superpowers:writing-skills |
 | 구현 전 아이디어 정리·설계 | /superpowers:brainstorming (레이아웃·와이어프레임 질문은 Visual Companion으로 목업) |
