@@ -92,6 +92,7 @@ Demiurge는 자체 구현보다 **검증된 외부 plugin을 wrapping**한다. `
 | 수렴 검증 오케스트레이션 | `rl-verify` (판정자·반박 검증자 페르소나 내장) | 검증 관점 일부를 `ouroboros`·`compound-engineering`에 위임 |
 | 리뷰 엔진 합성 | `review-ensemble` (여러 리뷰 엔진 병렬 실행 후 병합) | 각 엔진이 `code-review`·`compound-engineering`·`codex` |
 | 자율 완주 | `autopilot` (모드 판별 + 결정 로그 + DIGEST) | — |
+| 계획 승인 뒤 PR 까지 | `plan-to-pr` (개발 → 리뷰 → PR → 자동 리뷰 처리를 이어서 실행) | 구현과 리뷰 반영은 `superpowers` |
 | 심층 조사 | `deep-research` (3단계 프로토콜) | 웹 조사 도구는 런타임 기본 제공 |
 | 개별 리뷰·계획·디버깅 | — | `compound-engineering` · `superpowers` |
 | 교훈 누적 | — | `compound-engineering:ce-compound` |
@@ -116,6 +117,7 @@ cd ~/lab/demiurge
 /demiurge:deep-research <주제>     # 3단계 심층 조사
 /demiurge:rl-verify <대상>         # 수렴할 때까지 다관점 검증
 /demiurge:autopilot <plan.md>      # 자율주행 (사람 검토 사이클 포함)
+/demiurge:plan-to-pr               # 승인한 계획을 PR 과 자동 리뷰 처리까지 실행
 ```
 
 > 스킬은 `demiurge` 플러그인 네임스페이스로 로드되므로 접두어가 붙는다. 목록 확인은 `/plugin` 또는 `just stats`.
